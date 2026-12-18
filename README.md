@@ -1,3 +1,5 @@
+> **Educational / portfolio project.** A REST API in PHP developed around 2020–2022 while I was learning REST API development. Created as part of my job-search portfolio. Not intended for production use.
+
 ## Simple REST API in PHP.
 
 A simple REST API is written in PHP.
